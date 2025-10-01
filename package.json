@@ -1,0 +1,34 @@
+{
+    "name": "holyshit-typescript",
+    "description": "HolyShit is a new programming language.",
+    "author": {
+        "email": "mewax07@gmail.com",
+        "name": "mewax07"
+    },
+    "type": "module",
+    "scripts": {
+        "parse": "bun run scripts/parser.ts",
+        "build:release": "bun run scripts/build.ts release",
+        "build:debug": "bun run scripts/build.ts debug",
+
+        "w:dev:run:file": "bun src/cli.ts run ./code/src/main.hlysht",
+        "w:dev:run:folder": "bun src/cli.ts run ./code",
+        "w:dev:init": "bun src/cli.ts init ./code",
+        "w:dev:create": "bun src/cli.ts create maths",
+        "w:dev:install": "bun src/cli.ts install maths",
+        "w:dev:uninstall": "bun src/cli.ts uninstall maths",
+        "w:dev:update": "bun src/cli.ts update",
+        "w:dev:doc": "bun src/cli.ts gendoc ./code/src/main.hlysht",
+        "w:dev:translate": "bun src/cli.ts translate ./code",
+        "w:dev": "bun src/cli.ts"
+    },
+    "private": true,
+    "devDependencies": {
+        "@types/bun": "latest",
+        "@types/js-yaml": "4.0.9"
+    },
+    "dependencies": {
+        "js-yaml": "4.1.0",
+        "prettier": "3.6.2"
+    }
+}
